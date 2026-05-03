@@ -1,0 +1,366 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Centsible — Financial Literacy for the Next Generation</title>
+  <meta name="description" content="Centsible makes personal finance approachable and actionable for high schoolers through articles on Substack and live workshops at libraries and schools.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/styles.css">
+</head>
+<body>
+
+  <!-- NAV -->
+  <header class="nav" id="nav">
+    <div class="container nav__inner">
+      <a href="index.html" class="nav__brand">
+        <img src="assets/logo.png" alt="Centsible" class="nav__logo-img">
+        <span class="nav__brand-name">Centsible</span>
+      </a>
+      <nav class="nav__links" id="navLinks" aria-label="Main navigation">
+        <a href="index.html"     class="nav__link active">Home</a>
+        <a href="about.html"     class="nav__link">About</a>
+        <a href="articles.html"  class="nav__link">Articles</a>
+        <a href="workshops.html" class="nav__link">Workshops</a>
+        <a href="contact.html"   class="nav__link nav__cta">Contact</a>
+      </nav>
+      <button class="nav__toggle" id="navToggle" aria-label="Toggle navigation" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="container hero__inner">
+      <div class="hero__content">
+        <div class="hero__eyebrow">
+          <div class="hero__eyebrow-line"></div>
+          <span>Free Financial Education</span>
+        </div>
+        <h1>Money skills for the <em>next generation.</em></h1>
+        <p class="hero__text">Centsible makes personal finance approachable, honest, and actionable — through articles on Substack and live workshops at libraries and schools near you.</p>
+        <div class="hero__actions">
+          <a href="articles.html"  class="btn btn--primary btn--lg">Explore Articles</a>
+          <a href="workshops.html" class="btn btn--outline btn--lg">Find a Workshop</a>
+        </div>
+      </div>
+
+      <div class="hero__visual">
+        <div class="hero__card">
+          <div class="hero__logo-wrap">
+            <img src="assets/logo.png" alt="Centsible logo" class="hero__logo-img">
+            <span class="hero__logo-text">Centsible</span>
+          </div>
+          <div class="hero__stat-grid">
+            <div class="hero__stat">
+              <span class="hero__stat-num">50+</span>
+              <span class="hero__stat-label">Articles published</span>
+            </div>
+            <div class="hero__stat">
+              <span class="hero__stat-num">20+</span>
+              <span class="hero__stat-label">Workshops hosted</span>
+            </div>
+            <div class="hero__stat">
+              <span class="hero__stat-num">500+</span>
+              <span class="hero__stat-label">Students reached</span>
+            </div>
+            <div class="hero__stat">
+              <span class="hero__stat-num">Free</span>
+              <span class="hero__stat-label">Always free to access</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- THREE PILLARS -->
+  <section class="pillars">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-label">What We Cover</span>
+        <h2>Three topics every teenager should understand.</h2>
+        <p>From your first paycheck to your first investment, Centsible covers the financial basics school skips.</p>
+      </div>
+      <div class="pillars-grid">
+
+        <div class="pillar">
+          <div class="pillar__icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="#8FC9B5" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+              <ellipse cx="12" cy="8" rx="8" ry="4"/>
+              <path d="M4 8v4c0 2.21 3.58 4 8 4s8-1.79 8-4V8"/>
+              <path d="M4 12v4c0 2.21 3.58 4 8 4s8-1.79 8-4v-4"/>
+            </svg>
+          </div>
+          <h3>Saving</h3>
+          <p>Build the habit of paying yourself first. Emergency funds, high-yield savings accounts, and the frameworks that make saving automatic — not painful.</p>
+        </div>
+
+        <div class="pillar">
+          <div class="pillar__icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="#8FC9B5" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+              <polyline points="23 6 13.5 15.5 8.5 10.5 1 18"/>
+              <polyline points="17 6 23 6 23 12"/>
+            </svg>
+          </div>
+          <h3>Investing</h3>
+          <p>Index funds, compound interest, Roth IRAs — all demystified. Understand why starting at 16 puts you years ahead of most adults.</p>
+        </div>
+
+        <div class="pillar">
+          <div class="pillar__icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="#8FC9B5" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/>
+              <polyline points="14 2 14 8 20 8"/>
+              <line x1="16" y1="13" x2="8" y2="13"/>
+              <line x1="16" y1="17" x2="8" y2="17"/>
+              <polyline points="10 9 9 9 8 9"/>
+            </svg>
+          </div>
+          <h3>Taxes</h3>
+          <p>First paycheck, first W-2, first return. We break down the forms, deadlines, and deductions no one teaches in a classroom.</p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- FEATURED ARTICLES -->
+  <section style="background: var(--off-white); padding: 88px 0;">
+    <div class="container">
+      <div class="section-header section-header--row">
+        <div>
+          <span class="section-label">From the Journal</span>
+          <h2>Recent articles.</h2>
+        </div>
+        <a href="articles.html" class="btn btn--outline">View All Articles</a>
+      </div>
+      <div class="cards-grid">
+
+        <a href="https://open.substack.com/pub/centsiblenews/p/how-i-blew-my-first-paycheck-and" class="card" target="_blank" rel="noopener noreferrer">
+          <div class="card__thumb card__thumb--saving">
+            <svg class="card__thumb-icon" viewBox="0 0 24 24" fill="none" stroke="#3D8B6E" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+              <ellipse cx="12" cy="8" rx="8" ry="4"/>
+              <path d="M4 8v4c0 2.21 3.58 4 8 4s8-1.79 8-4V8"/>
+              <path d="M4 12v4c0 2.21 3.58 4 8 4s8-1.79 8-4v-4"/>
+            </svg>
+          </div>
+          <div class="card__body">
+            <div class="card__meta">
+              <span class="badge badge--saving">Saving</span>
+              <span class="card__read-time">5 min read</span>
+            </div>
+            <h3>How I Blew My First Paycheck — and What I Wish I Knew</h3>
+            <p>I spent my entire first paycheck on a beach trip. Here's the budgeting framework I wish I had — and how the 50/30/20 rule makes spending guilt-free.</p>
+            <div class="card__footer">
+              <span class="card__link">Read on Substack
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+              </span>
+            </div>
+          </div>
+        </a>
+
+        <a href="https://open.substack.com/pub/centsiblenews/p/why-you-should-open-a-roth-ira-before" class="card" target="_blank" rel="noopener noreferrer">
+          <div class="card__thumb card__thumb--investing">
+            <svg class="card__thumb-icon" viewBox="0 0 24 24" fill="none" stroke="#1E3557" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+              <polyline points="23 6 13.5 15.5 8.5 10.5 1 18"/>
+              <polyline points="17 6 23 6 23 12"/>
+            </svg>
+          </div>
+          <div class="card__body">
+            <div class="card__meta">
+              <span class="badge badge--investing">Investing</span>
+              <span class="card__read-time">6 min read</span>
+            </div>
+            <h3>Why You Should Open a Roth IRA Before You Graduate</h3>
+            <p>A $1,000 invested at 16 grows to ~$16,000 by retirement. Here's what a Roth IRA is and why starting in high school is a massive advantage.</p>
+            <div class="card__footer">
+              <span class="card__link">Read on Substack
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+              </span>
+            </div>
+          </div>
+        </a>
+
+        <a href="https://centsiblenews.substack.com/" class="card" target="_blank" rel="noopener noreferrer">
+          <div class="card__thumb card__thumb--taxes">
+            <svg class="card__thumb-icon" viewBox="0 0 24 24" fill="none" stroke="#5B4A99" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/>
+              <polyline points="14 2 14 8 20 8"/>
+              <line x1="16" y1="13" x2="8" y2="13"/>
+              <line x1="16" y1="17" x2="8" y2="17"/>
+            </svg>
+          </div>
+          <div class="card__body">
+            <div class="card__meta">
+              <span class="badge badge--taxes">Taxes</span>
+              <span class="card__read-time">Coming soon</span>
+            </div>
+            <h3>Your First W-2: A Complete Walkthrough for First-Time Filers</h3>
+            <p>Got a job this year? That means a tax return is coming. Subscribe to get this article when it drops.</p>
+            <div class="card__footer">
+              <span class="card__link">Subscribe on Substack
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+              </span>
+            </div>
+          </div>
+        </a>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- WORKSHOP HIGHLIGHT -->
+  <section class="workshop-highlight">
+    <div class="container">
+      <div class="workshop-highlight__inner">
+
+        <div>
+          <span class="section-label">Live Workshops</span>
+          <h2>Learning works better in person.</h2>
+          <p class="workshop-highlight__lead">We bring Centsible's curriculum directly to libraries, classrooms, and community centers — interactive, free, and built for teenagers.</p>
+
+          <div class="workshop-points">
+            <div class="workshop-point">
+              <div class="workshop-point__check">
+                <svg viewBox="0 0 24 24" fill="none" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+              </div>
+              <div class="workshop-point__text">
+                <h4>Hands-on activities</h4>
+                <p>Budget simulations, investment games, and real-world tax scenarios you can actually apply.</p>
+              </div>
+            </div>
+            <div class="workshop-point">
+              <div class="workshop-point__check">
+                <svg viewBox="0 0 24 24" fill="none" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+              </div>
+              <div class="workshop-point__text">
+                <h4>Live Q&A</h4>
+                <p>Every session ends with open questions. No topic is off-limits — no question is too basic.</p>
+              </div>
+            </div>
+            <div class="workshop-point">
+              <div class="workshop-point__check">
+                <svg viewBox="0 0 24 24" fill="none" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+              </div>
+              <div class="workshop-point__text">
+                <h4>Always free for attendees</h4>
+                <p>No cost, no upsells, no products being pushed. Just education — plain and simple.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="workshop-highlight__actions">
+            <a href="workshops.html" class="btn btn--white">Learn More</a>
+            <a href="contact.html"   class="btn btn--ghost-mint">Host a Workshop</a>
+          </div>
+        </div>
+
+        <div class="workshop-panel">
+          <p class="workshop-panel__label">Recent Venues</p>
+          <div class="venue-list">
+            <div class="venue-item">
+              <div class="venue-item__dot"></div>
+              <div>
+                <div class="venue-item__name">Sacramento Public Library</div>
+                <div class="venue-item__loc">Sacramento, CA</div>
+              </div>
+            </div>
+            <div class="venue-item">
+              <div class="venue-item__dot"></div>
+              <div>
+                <div class="venue-item__name">Davis Senior High School</div>
+                <div class="venue-item__loc">Davis, CA</div>
+              </div>
+            </div>
+            <div class="venue-item">
+              <div class="venue-item__dot"></div>
+              <div>
+                <div class="venue-item__name">Woodland Community College</div>
+                <div class="venue-item__loc">Woodland, CA</div>
+              </div>
+            </div>
+            <div class="venue-item">
+              <div class="venue-item__dot"></div>
+              <div>
+                <div class="venue-item__name">Yolo County Library</div>
+                <div class="venue-item__loc">Woodland, CA</div>
+              </div>
+            </div>
+            <div class="venue-item">
+              <div class="venue-item__dot"></div>
+              <div>
+                <div class="venue-item__name">Roseville City School District</div>
+                <div class="venue-item__loc">Roseville, CA</div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- SUBSTACK CTA -->
+  <section class="cta-strip">
+    <div class="container">
+      <span class="section-label">Stay in the Loop</span>
+      <h2>Never miss a new article.</h2>
+      <p>Subscribe on Substack and get Centsible's guides, explainers, and financial tips delivered straight to your inbox — free, always.</p>
+      <a href="https://centsiblenews.substack.com/" class="btn btn--primary btn--lg" target="_blank" rel="noopener noreferrer">Subscribe on Substack &rarr;</a>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__grid">
+        <div class="footer__brand">
+          <div class="footer__brand-row">
+            <img src="assets/logo.png" alt="Centsible" class="footer__logo-img">
+            <span class="footer__brand-name">Centsible</span>
+          </div>
+          <p class="footer__tagline">Financial literacy for the next generation. Free articles, live workshops, real skills.</p>
+        </div>
+        <div class="footer__col">
+          <h4>Pages</h4>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="articles.html">Articles</a></li>
+            <li><a href="workshops.html">Workshops</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+        <div class="footer__col">
+          <h4>Topics</h4>
+          <ul>
+            <li><a href="articles.html?topic=saving">Saving</a></li>
+            <li><a href="articles.html?topic=investing">Investing</a></li>
+            <li><a href="articles.html?topic=taxes">Taxes</a></li>
+            <li><a href="articles.html?topic=general">General</a></li>
+          </ul>
+        </div>
+        <div class="footer__col">
+          <h4>Connect</h4>
+          <ul>
+            <li><a href="https://centsiblenews.substack.com/" target="_blank" rel="noopener">Substack</a></li>
+            <li><a href="#" target="_blank" rel="noopener">Instagram</a></li>
+            <li><a href="#" target="_blank" rel="noopener">LinkedIn</a></li>
+            <li><a href="contact.html">Email Us</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer__bottom">
+        <p>&copy; 2025 Centsible. All rights reserved.</p>
+        <a href="#">Privacy Policy</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="assets/script.js"></script>
+</body>
+</html>

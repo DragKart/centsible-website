@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact — Centsible</title>
+  <meta name="description" content="Get in touch with Centsible. Questions, workshop inquiries, article feedback, or media requests — we'd love to hear from you.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/styles.css">
+</head>
+<body>
+
+  <!-- NAV -->
+  <header class="nav" id="nav">
+    <div class="container nav__inner">
+      <a href="index.html" class="nav__brand">
+        <img src="assets/logo.png" alt="Centsible" class="nav__logo-img">
+        <span class="nav__brand-name">Centsible</span>
+      </a>
+      <nav class="nav__links" id="navLinks" aria-label="Main navigation">
+        <a href="index.html"     class="nav__link">Home</a>
+        <a href="about.html"     class="nav__link">About</a>
+        <a href="articles.html"  class="nav__link">Articles</a>
+        <a href="workshops.html" class="nav__link">Workshops</a>
+        <a href="contact.html"   class="nav__link nav__cta active">Contact</a>
+      </nav>
+      <button class="nav__toggle" id="navToggle" aria-label="Toggle navigation" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- PAGE HERO -->
+  <section class="page-hero">
+    <div class="container">
+      <span class="section-label">Get In Touch</span>
+      <h1>We'd love to hear from you.</h1>
+      <p>Questions, ideas, feedback, workshop inquiries, or just a hello — fill out the form or reach us directly through any of the links below.</p>
+    </div>
+  </section>
+
+  <!-- CONTACT LAYOUT -->
+  <section style="padding: 80px 0 96px;">
+    <div class="container">
+      <div class="contact-layout">
+
+        <!-- LEFT: Info & Links -->
+        <div class="contact-info">
+          <h2>How can we help?</h2>
+          <p>Whether you're a student with a question, a librarian exploring a workshop partnership, a journalist working on a story, or just a curious reader — we're happy to connect.</p>
+
+          <div class="contact-links">
+
+            <a href="https://centsiblenews.substack.com/" class="contact-link" target="_blank" rel="noopener noreferrer">
+              <div class="contact-link__icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="#3D8B6E" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M22 4H2v4h20V4z"/>
+                  <path d="M2 10v10l10-5 10 5V10H2z"/>
+                </svg>
+              </div>
+              <div class="contact-link__meta">
+                <span class="contact-link__label">Read &amp; Subscribe</span>
+                <span class="contact-link__value">centsiblenews.substack.com</span>
+              </div>
+            </a>
+
+            <a href="#" class="contact-link" target="_blank" rel="noopener noreferrer">
+              <div class="contact-link__icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="#3D8B6E" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+                  <rect x="2" y="2" width="20" height="20" rx="5" ry="5"/>
+                  <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/>
+                  <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/>
+                </svg>
+              </div>
+              <div class="contact-link__meta">
+                <span class="contact-link__label">Follow Along</span>
+                <span class="contact-link__value">@centsible on Instagram</span>
+              </div>
+            </a>
+
+            <a href="#" class="contact-link" target="_blank" rel="noopener noreferrer">
+              <div class="contact-link__icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="#3D8B6E" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/>
+                  <rect x="2" y="9" width="4" height="12"/>
+                  <circle cx="4" cy="4" r="2"/>
+                </svg>
+              </div>
+              <div class="contact-link__meta">
+                <span class="contact-link__label">Connect Professionally</span>
+                <span class="contact-link__value">Centsible on LinkedIn</span>
+              </div>
+            </a>
+
+            <a href="workshops.html" class="contact-link">
+              <div class="contact-link__icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="#3D8B6E" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M22 10v6M2 10l10-5 10 5-10 5z"/>
+                  <path d="M6 12v5c3 3 9 3 12 0v-5"/>
+                </svg>
+              </div>
+              <div class="contact-link__meta">
+                <span class="contact-link__label">Interested in Hosting?</span>
+                <span class="contact-link__value">Workshop Inquiry Form &rarr;</span>
+              </div>
+            </a>
+
+          </div>
+        </div>
+
+        <!-- RIGHT: Contact Form -->
+        <div class="form-card">
+          <h3 style="font-size:1.25rem; margin-bottom: 6px;">Send a Message</h3>
+          <p style="font-size:.9rem; margin-bottom:28px;">We typically respond within 2 business days.</p>
+
+          <form class="form js-form" novalidate>
+
+            <div class="form-row">
+              <div class="form-group">
+                <label for="c-name">Your Name *</label>
+                <input type="text" id="c-name" name="name" required placeholder="Jane Smith">
+              </div>
+              <div class="form-group">
+                <label for="c-email">Email Address *</label>
+                <input type="email" id="c-email" name="email" required placeholder="jane@example.com">
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="c-subject">Subject *</label>
+              <select id="c-subject" name="subject" required>
+                <option value="" disabled selected>Select a topic</option>
+                <option>General question</option>
+                <option>Workshop inquiry</option>
+                <option>Article feedback or suggestion</option>
+                <option>Media / press</option>
+                <option>Partnership opportunity</option>
+                <option>Other</option>
+              </select>
+            </div>
+
+            <div class="form-group">
+              <label for="c-message">Message *</label>
+              <textarea id="c-message" name="message" required placeholder="Tell us what's on your mind..."></textarea>
+            </div>
+
+            <div class="form-success">
+              Message sent! We'll get back to you within 2 business days.
+            </div>
+
+            <button type="submit" class="btn btn--primary">Send Message &rarr;</button>
+
+          </form>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ STRIP -->
+  <section style="background: var(--off-white); padding: 72px 0;">
+    <div class="container">
+      <div class="section-header section-header--center">
+        <span class="section-label">Quick Answers</span>
+        <h2>Frequently asked questions.</h2>
+      </div>
+      <div style="display:grid; grid-template-columns: repeat(2, 1fr); gap: 20px; max-width: 900px; margin: 0 auto;">
+
+        <div style="background: var(--white); border: 1px solid var(--gray-100); border-radius: var(--r); padding: 28px;">
+          <h4 style="margin-bottom:10px; font-size:1rem;">Are the articles really free?</h4>
+          <p style="font-size:.9rem;">Yes — always. Centsible publishes on Substack and all articles are free to read. No paywall, no subscription required.</p>
+        </div>
+
+        <div style="background: var(--white); border: 1px solid var(--gray-100); border-radius: var(--r); padding: 28px;">
+          <h4 style="margin-bottom:10px; font-size:1rem;">Do workshops cost anything to host?</h4>
+          <p style="font-size:.9rem;">No. There's no cost to the hosting organization and no cost to attendees. Centsible covers all materials and facilitation.</p>
+        </div>
+
+        <div style="background: var(--white); border: 1px solid var(--gray-100); border-radius: var(--r); padding: 28px;">
+          <h4 style="margin-bottom:10px; font-size:1rem;">What age group do workshops target?</h4>
+          <p style="font-size:.9rem;">Workshops are designed for high school students (grades 9–12), but the content is adaptable for middle schoolers and community college students.</p>
+        </div>
+
+        <div style="background: var(--white); border: 1px solid var(--gray-100); border-radius: var(--r); padding: 28px;">
+          <h4 style="margin-bottom:10px; font-size:1rem;">Do you serve areas outside California?</h4>
+          <p style="font-size:.9rem;">Currently we focus on Northern California, but we're growing. Reach out through the contact form and let's talk — virtual sessions are also an option.</p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__grid">
+        <div class="footer__brand">
+          <div class="footer__brand-row">
+            <img src="assets/logo.png" alt="Centsible" class="footer__logo-img">
+            <span class="footer__brand-name">Centsible</span>
+          </div>
+          <p class="footer__tagline">Financial literacy for the next generation. Free articles, live workshops, real skills.</p>
+        </div>
+        <div class="footer__col">
+          <h4>Pages</h4>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="articles.html">Articles</a></li>
+            <li><a href="workshops.html">Workshops</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+        <div class="footer__col">
+          <h4>Topics</h4>
+          <ul>
+            <li><a href="articles.html?topic=saving">Saving</a></li>
+            <li><a href="articles.html?topic=investing">Investing</a></li>
+            <li><a href="articles.html?topic=taxes">Taxes</a></li>
+            <li><a href="articles.html?topic=general">General</a></li>
+          </ul>
+        </div>
+        <div class="footer__col">
+          <h4>Connect</h4>
+          <ul>
+            <li><a href="https://centsiblenews.substack.com/" target="_blank" rel="noopener">Substack</a></li>
+            <li><a href="#" target="_blank" rel="noopener">Instagram</a></li>
+            <li><a href="#" target="_blank" rel="noopener">LinkedIn</a></li>
+            <li><a href="contact.html">Email Us</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer__bottom">
+        <p>&copy; 2025 Centsible. All rights reserved.</p>
+        <a href="#">Privacy Policy</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="assets/script.js"></script>
+</body>
+</html>
+ml>

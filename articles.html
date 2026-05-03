@@ -1,0 +1,336 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Articles — Centsible</title>
+  <meta name="description" content="Browse Centsible's library of personal finance articles on saving, investing, taxes, and more — written for high schoolers.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/styles.css">
+</head>
+<body>
+
+  <!-- NAV -->
+  <header class="nav" id="nav">
+    <div class="container nav__inner">
+      <a href="index.html" class="nav__brand">
+        <img src="assets/logo.png" alt="Centsible" class="nav__logo-img">
+        <span class="nav__brand-name">Centsible</span>
+      </a>
+      <nav class="nav__links" id="navLinks" aria-label="Main navigation">
+        <a href="index.html"     class="nav__link">Home</a>
+        <a href="about.html"     class="nav__link">About</a>
+        <a href="articles.html"  class="nav__link active">Articles</a>
+        <a href="workshops.html" class="nav__link">Workshops</a>
+        <a href="contact.html"   class="nav__link nav__cta">Contact</a>
+      </nav>
+      <button class="nav__toggle" id="navToggle" aria-label="Toggle navigation" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- PAGE HERO -->
+  <section class="page-hero">
+    <div class="container">
+      <span class="section-label">From the Journal</span>
+      <h1>Articles on money that actually matter.</h1>
+      <p>Clear, jargon-free guides on saving, investing, taxes, and the financial decisions that shape your future. Published on Substack — always free to read.</p>
+    </div>
+  </section>
+
+  <!-- ARTICLE GRID -->
+  <section style="padding: 72px 0 88px;">
+    <div class="container">
+
+      <!-- Filter Bar -->
+      <div class="filter-bar" role="group" aria-label="Filter articles by topic">
+        <button class="filter-btn active" data-topic="all">All Articles</button>
+        <button class="filter-btn" data-topic="saving">Saving</button>
+        <button class="filter-btn" data-topic="investing">Investing</button>
+        <button class="filter-btn" data-topic="taxes">Taxes</button>
+        <button class="filter-btn" data-topic="general">General</button>
+      </div>
+
+      <!-- Grid -->
+      <div class="cards-grid" id="articlesGrid">
+
+        <!-- SAVING -->
+        <a href="https://open.substack.com/pub/centsiblenews/p/how-i-blew-my-first-paycheck-and" class="card article-card" data-topic="saving" target="_blank" rel="noopener noreferrer">
+          <div class="card__thumb card__thumb--saving">
+            <svg class="card__thumb-icon" viewBox="0 0 24 24" fill="none" stroke="#3D8B6E" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+              <ellipse cx="12" cy="8" rx="8" ry="4"/>
+              <path d="M4 8v4c0 2.21 3.58 4 8 4s8-1.79 8-4V8"/>
+              <path d="M4 12v4c0 2.21 3.58 4 8 4s8-1.79 8-4v-4"/>
+            </svg>
+          </div>
+          <div class="card__body">
+            <div class="card__meta"><span class="badge badge--saving">Saving</span><span class="card__read-time">5 min read</span></div>
+            <h3>How I Blew My First Paycheck — and What I Wish I Knew</h3>
+            <p>I spent my entire first paycheck on a beach trip. Here's the budgeting framework I wish I had — and how the 50/30/20 rule actually makes spending guilt-free.</p>
+            <div class="card__footer">
+              <span class="card__link">Read on Substack <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M12 5l7 7-7 7"/></svg></span>
+            </div>
+          </div>
+        </a>
+
+        <a href="https://centsiblenews.substack.com/" class="card article-card" data-topic="saving" target="_blank" rel="noopener noreferrer">
+          <div class="card__thumb card__thumb--saving">
+            <svg class="card__thumb-icon" viewBox="0 0 24 24" fill="none" stroke="#3D8B6E" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M12 2v20M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/>
+            </svg>
+          </div>
+          <div class="card__body">
+            <div class="card__meta"><span class="badge badge--saving">Saving</span><span class="card__read-time">4 min read</span></div>
+            <h3>High-Yield Savings Accounts: What Every Teen With a Job Should Know</h3>
+            <p>Your money is probably sitting in an account earning nearly nothing. Here's how to fix that in about 15 minutes.</p>
+            <div class="card__footer">
+              <span class="card__link">Read on Substack <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M12 5l7 7-7 7"/></svg></span>
+            </div>
+          </div>
+        </a>
+
+        <a href="https://centsiblenews.substack.com/" class="card article-card" data-topic="saving" target="_blank" rel="noopener noreferrer">
+          <div class="card__thumb card__thumb--saving">
+            <svg class="card__thumb-icon" viewBox="0 0 24 24" fill="none" stroke="#3D8B6E" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+              <circle cx="12" cy="12" r="10"/>
+              <polyline points="12 6 12 12 16 14"/>
+            </svg>
+          </div>
+          <div class="card__body">
+            <div class="card__meta"><span class="badge badge--saving">Saving</span><span class="card__read-time">6 min read</span></div>
+            <h3>Emergency Funds: Why Your First $1,000 Is the Most Important Money You'll Ever Save</h3>
+            <p>Before you invest a dollar, you need this foundation. Here's what an emergency fund is, how big it should be, and where to keep it.</p>
+            <div class="card__footer">
+              <span class="card__link">Read on Substack <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M12 5l7 7-7 7"/></svg></span>
+            </div>
+          </div>
+        </a>
+
+        <!-- INVESTING -->
+        <a href="https://open.substack.com/pub/centsiblenews/p/why-you-should-open-a-roth-ira-before" class="card article-card" data-topic="investing" target="_blank" rel="noopener noreferrer">
+          <div class="card__thumb card__thumb--investing">
+            <svg class="card__thumb-icon" viewBox="0 0 24 24" fill="none" stroke="#1E3557" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+              <polyline points="23 6 13.5 15.5 8.5 10.5 1 18"/>
+              <polyline points="17 6 23 6 23 12"/>
+            </svg>
+          </div>
+          <div class="card__body">
+            <div class="card__meta"><span class="badge badge--investing">Investing</span><span class="card__read-time">6 min read</span></div>
+            <h3>Why You Should Open a Roth IRA Before You Graduate</h3>
+            <p>A $1,000 investment at 16 grows to ~$16,000 by retirement. Here's what a Roth IRA is, why your tax bracket right now is the lowest it'll ever be, and how to open one.</p>
+            <div class="card__footer">
+              <span class="card__link">Read on Substack <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M12 5l7 7-7 7"/></svg></span>
+            </div>
+          </div>
+        </a>
+
+        <a href="https://centsiblenews.substack.com/" class="card article-card" data-topic="investing" target="_blank" rel="noopener noreferrer">
+          <div class="card__thumb card__thumb--investing">
+            <svg class="card__thumb-icon" viewBox="0 0 24 24" fill="none" stroke="#1E3557" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+              <rect x="2" y="3" width="20" height="14" rx="2"/>
+              <line x1="8" y1="21" x2="16" y2="21"/>
+              <line x1="12" y1="17" x2="12" y2="21"/>
+            </svg>
+          </div>
+          <div class="card__body">
+            <div class="card__meta"><span class="badge badge--investing">Investing</span><span class="card__read-time">8 min read</span></div>
+            <h3>Compound Interest: Why Einstein Called It the Eighth Wonder of the World</h3>
+            <p>A dollar invested at 16 is worth far more than a dollar invested at 26. Here's the math — and why starting now changes everything.</p>
+            <div class="card__footer">
+              <span class="card__link">Read on Substack <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M12 5l7 7-7 7"/></svg></span>
+            </div>
+          </div>
+        </a>
+
+        <a href="https://centsiblenews.substack.com/" class="card article-card" data-topic="investing" target="_blank" rel="noopener noreferrer">
+          <div class="card__thumb card__thumb--investing">
+            <svg class="card__thumb-icon" viewBox="0 0 24 24" fill="none" stroke="#1E3557" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2z"/>
+              <path d="M9.09 9a3 3 0 0 1 5.83 1c0 2-3 3-3 3"/>
+              <line x1="12" y1="17" x2="12.01" y2="17"/>
+            </svg>
+          </div>
+          <div class="card__body">
+            <div class="card__meta"><span class="badge badge--investing">Investing</span><span class="card__read-time">6 min read</span></div>
+            <h3>What Is a Roth IRA — and Can You Open One Before You're 18?</h3>
+            <p>A Roth IRA might be the best tax deal available to teenagers with earned income. Here's how it works and how to get started.</p>
+            <div class="card__footer">
+              <span class="card__link">Read on Substack <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M12 5l7 7-7 7"/></svg></span>
+            </div>
+          </div>
+        </a>
+
+        <a href="https://centsiblenews.substack.com/" class="card article-card" data-topic="investing" target="_blank" rel="noopener noreferrer">
+          <div class="card__thumb card__thumb--investing">
+            <svg class="card__thumb-icon" viewBox="0 0 24 24" fill="none" stroke="#1E3557" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+              <line x1="18" y1="20" x2="18" y2="10"/>
+              <line x1="12" y1="20" x2="12" y2="4"/>
+              <line x1="6"  y1="20" x2="6"  y2="14"/>
+            </svg>
+          </div>
+          <div class="card__body">
+            <div class="card__meta"><span class="badge badge--investing">Investing</span><span class="card__read-time">5 min read</span></div>
+            <h3>Stocks vs. Bonds vs. Funds: The Beginner's Guide to Knowing the Difference</h3>
+            <p>Three of the most common investing terms — finally explained without the Wall Street jargon that makes everyone's eyes glaze over.</p>
+            <div class="card__footer">
+              <span class="card__link">Read on Substack <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M12 5l7 7-7 7"/></svg></span>
+            </div>
+          </div>
+        </a>
+
+        <!-- TAXES -->
+        <a href="https://centsiblenews.substack.com/" class="card article-card" data-topic="taxes" target="_blank" rel="noopener noreferrer">
+          <div class="card__thumb card__thumb--taxes">
+            <svg class="card__thumb-icon" viewBox="0 0 24 24" fill="none" stroke="#5B4A99" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/>
+              <polyline points="14 2 14 8 20 8"/>
+              <line x1="16" y1="13" x2="8" y2="13"/>
+              <line x1="16" y1="17" x2="8" y2="17"/>
+            </svg>
+          </div>
+          <div class="card__body">
+            <div class="card__meta"><span class="badge badge--taxes">Taxes</span><span class="card__read-time">6 min read</span></div>
+            <h3>Your First W-2: A Complete Walkthrough for First-Time Filers</h3>
+            <p>Got a job this year? That means a tax return is coming. Here's exactly what to do with that form that arrives in January.</p>
+            <div class="card__footer">
+              <span class="card__link">Read on Substack <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M12 5l7 7-7 7"/></svg></span>
+            </div>
+          </div>
+        </a>
+
+        <a href="https://centsiblenews.substack.com/" class="card article-card" data-topic="taxes" target="_blank" rel="noopener noreferrer">
+          <div class="card__thumb card__thumb--taxes">
+            <svg class="card__thumb-icon" viewBox="0 0 24 24" fill="none" stroke="#5B4A99" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+              <rect x="2" y="7" width="20" height="14" rx="2"/>
+              <path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"/>
+            </svg>
+          </div>
+          <div class="card__body">
+            <div class="card__meta"><span class="badge badge--taxes">Taxes</span><span class="card__read-time">5 min read</span></div>
+            <h3>What Is a Tax Bracket, Actually? (No, You Don't Lose All Your Money)</h3>
+            <p>The most misunderstood concept in personal finance — clarified in five minutes. Spoiler: earning more money is always a good thing.</p>
+            <div class="card__footer">
+              <span class="card__link">Read on Substack <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M12 5l7 7-7 7"/></svg></span>
+            </div>
+          </div>
+        </a>
+
+        <a href="https://centsiblenews.substack.com/" class="card article-card" data-topic="taxes" target="_blank" rel="noopener noreferrer">
+          <div class="card__thumb card__thumb--taxes">
+            <svg class="card__thumb-icon" viewBox="0 0 24 24" fill="none" stroke="#5B4A99" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"/>
+            </svg>
+          </div>
+          <div class="card__body">
+            <div class="card__meta"><span class="badge badge--taxes">Taxes</span><span class="card__read-time">7 min read</span></div>
+            <h3>Tax-Advantaged Accounts Explained: Why They Matter More Than You Think</h3>
+            <p>401(k)s, HSAs, Roth IRAs — these aren't just for adults. Here's a clear look at what each does and which ones you can use right now.</p>
+            <div class="card__footer">
+              <span class="card__link">Read on Substack <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M12 5l7 7-7 7"/></svg></span>
+            </div>
+          </div>
+        </a>
+
+        <!-- GENERAL -->
+        <a href="https://centsiblenews.substack.com/" class="card article-card" data-topic="general" target="_blank" rel="noopener noreferrer">
+          <div class="card__thumb card__thumb--general">
+            <svg class="card__thumb-icon" viewBox="0 0 24 24" fill="none" stroke="#4A5A6B" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+              <circle cx="12" cy="12" r="10"/>
+              <path d="M9.09 9a3 3 0 0 1 5.83 1c0 2-3 3-3 3"/>
+              <line x1="12" y1="17" x2="12.01" y2="17"/>
+            </svg>
+          </div>
+          <div class="card__body">
+            <div class="card__meta"><span class="badge badge--general">General</span><span class="card__read-time">8 min read</span></div>
+            <h3>The Financial Decisions That Matter Most in Your 20s — Made in Your Teens</h3>
+            <p>The habits and accounts you set up before you graduate have an outsized impact. Here's a roadmap for the decisions that compound over decades.</p>
+            <div class="card__footer">
+              <span class="card__link">Read on Substack <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M12 5l7 7-7 7"/></svg></span>
+            </div>
+          </div>
+        </a>
+
+        <a href="https://centsiblenews.substack.com/" class="card article-card" data-topic="general" target="_blank" rel="noopener noreferrer">
+          <div class="card__thumb card__thumb--general">
+            <svg class="card__thumb-icon" viewBox="0 0 24 24" fill="none" stroke="#4A5A6B" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+              <rect x="1" y="4" width="22" height="16" rx="2" ry="2"/>
+              <line x1="1" y1="10" x2="23" y2="10"/>
+            </svg>
+          </div>
+          <div class="card__body">
+            <div class="card__meta"><span class="badge badge--general">General</span><span class="card__read-time">5 min read</span></div>
+            <h3>Credit Scores 101: How to Build Yours Before You Even Graduate</h3>
+            <p>Your credit score affects apartments, car loans, and sometimes jobs. Here's how it works — and the safest way to start building it young.</p>
+            <div class="card__footer">
+              <span class="card__link">Read on Substack <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M12 5l7 7-7 7"/></svg></span>
+            </div>
+          </div>
+        </a>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- SUBSTACK CTA -->
+  <section class="cta-strip">
+    <div class="container">
+      <span class="section-label">More Every Week</span>
+      <h2>New articles published regularly.</h2>
+      <p>Subscribe on Substack to get every new article delivered straight to your inbox — free, always, no spam.</p>
+      <a href="https://centsiblenews.substack.com/" class="btn btn--primary btn--lg" target="_blank" rel="noopener noreferrer">Subscribe on Substack &rarr;</a>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__grid">
+        <div class="footer__brand">
+          <div class="footer__brand-row">
+            <img src="assets/logo.png" alt="Centsible" class="footer__logo-img">
+            <span class="footer__brand-name">Centsible</span>
+          </div>
+          <p class="footer__tagline">Financial literacy for the next generation. Free articles, live workshops, real skills.</p>
+        </div>
+        <div class="footer__col">
+          <h4>Pages</h4>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="articles.html">Articles</a></li>
+            <li><a href="workshops.html">Workshops</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+        <div class="footer__col">
+          <h4>Topics</h4>
+          <ul>
+            <li><a href="articles.html?topic=saving">Saving</a></li>
+            <li><a href="articles.html?topic=investing">Investing</a></li>
+            <li><a href="articles.html?topic=taxes">Taxes</a></li>
+            <li><a href="articles.html?topic=general">General</a></li>
+          </ul>
+        </div>
+        <div class="footer__col">
+          <h4>Connect</h4>
+          <ul>
+            <li><a href="https://centsiblenews.substack.com/" target="_blank" rel="noopener">Substack</a></li>
+            <li><a href="#" target="_blank" rel="noopener">Instagram</a></li>
+            <li><a href="#" target="_blank" rel="noopener">LinkedIn</a></li>
+            <li><a href="contact.html">Email Us</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer__bottom">
+        <p>&copy; 2025 Centsible. All rights reserved.</p>
+        <a href="#">Privacy Policy</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="assets/script.js"></script>
+</body>
+</html>
