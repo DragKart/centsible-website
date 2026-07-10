@@ -1,0 +1,565 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Calculators — Centsible</title>
+  <meta name="description" content="Free financial calculators for high schoolers — Roth IRA growth, 50/30/20 budget, compound interest, loan, and credit card payoff.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/styles.css">
+</head>
+<body>
+
+  <!-- NAV -->
+  <header class="nav" id="nav">
+    <div class="container nav__inner">
+      <a href="index.html" class="nav__brand">
+        <img src="assets/logo.png" alt="Centsible" class="nav__logo-img">
+        <span class="nav__brand-name">Centsible</span>
+      </a>
+      <nav class="nav__links" id="navLinks" aria-label="Main navigation">
+        <a href="index.html"       class="nav__link">Home</a>
+        <a href="about.html"       class="nav__link">About</a>
+        <a href="articles.html"    class="nav__link">Articles</a>
+        <a href="workshops.html"   class="nav__link">Workshops</a>
+        <a href="calculators.html" class="nav__link active">Calculators</a>
+        <a href="contact.html"     class="nav__link nav__cta">Contact</a>
+      </nav>
+      <button class="nav__toggle" id="navToggle" aria-label="Toggle navigation" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- PAGE HERO -->
+  <section class="page-hero">
+    <div class="container">
+      <span class="section-label">Interactive Tools</span>
+      <h1>See the numbers for yourself.</h1>
+      <p>Plug in your own numbers and watch the math work in real time. These calculators are built around the same concepts covered in Centsible's articles and workshops.</p>
+    </div>
+  </section>
+
+  <!-- CALCULATORS -->
+  <section style="padding: 60px 0 96px;">
+    <div class="container">
+
+      <!-- Tab Bar -->
+      <div class="calc-tabs" role="tablist">
+        <button class="calc-tab active" data-panel="calc-roth"     role="tab">Roth IRA Growth</button>
+        <button class="calc-tab"        data-panel="calc-budget"   role="tab">50/30/20 Budget</button>
+        <button class="calc-tab"        data-panel="calc-compound" role="tab">Compound Interest</button>
+        <button class="calc-tab"        data-panel="calc-loan"     role="tab">Loan Payment</button>
+        <button class="calc-tab"        data-panel="calc-credit"   role="tab">Credit Card Payoff</button>
+      </div>
+
+      <!-- ═══════════════════════════════════════
+           PANEL 1 — ROTH IRA
+      ═══════════════════════════════════════ -->
+      <div id="calc-roth" class="calc-panel active">
+        <div class="calc-layout">
+
+          <div class="calc-inputs">
+            <h3>Roth IRA Growth Calculator</h3>
+            <p>A Roth IRA grows completely tax-free. See how much yours could be worth by retirement — and how much more you earn by starting now versus waiting until 25.</p>
+
+            <div class="calc-group">
+              <div class="calc-group-header">
+                <label for="r-age">Your Current Age</label>
+                <span class="calc-val" id="r-age-v">16</span>
+              </div>
+              <input type="range" class="calc-slider" id="r-age"
+                     min="13" max="22" step="1" value="16"
+                     oninput="calcRoth()">
+            </div>
+
+            <div class="calc-group">
+              <div class="calc-group-header">
+                <label for="r-contrib">Annual Contribution</label>
+              </div>
+              <div class="calc-input-wrap">
+                <span class="pfx">$</span>
+                <input type="number" id="r-contrib" value="2000" min="0" max="7000" step="100"
+                       oninput="calcRoth()">
+              </div>
+              <p class="calc-hint">2025 IRS limit: $7,000/year &nbsp;·&nbsp; Must have earned income to contribute</p>
+            </div>
+
+            <div class="calc-group">
+              <div class="calc-group-header">
+                <label for="r-rate">Expected Annual Return</label>
+                <span class="calc-val" id="r-rate-v">7.0%</span>
+              </div>
+              <input type="range" class="calc-slider" id="r-rate"
+                     min="4" max="12" step="0.5" value="7"
+                     oninput="calcRoth()">
+              <p class="calc-hint">The S&amp;P 500 has averaged ~10% historically. 7% is a conservative estimate.</p>
+            </div>
+
+            <div class="calc-group">
+              <div class="calc-group-header">
+                <label for="r-retire">Retirement Age</label>
+                <span class="calc-val" id="r-retire-v">65</span>
+              </div>
+              <input type="range" class="calc-slider" id="r-retire"
+                     min="55" max="70" step="1" value="65"
+                     oninput="calcRoth()">
+            </div>
+          </div>
+
+          <div class="calc-results">
+            <p class="calc-result-eyebrow">Projected Balance at Age <span id="r-retire-v2" style="color:rgba(255,255,255,.7)">65</span></p>
+            <p class="calc-result-hero" id="r-out-balance">$0</p>
+            <p class="calc-result-hero-sub">100% tax-free at withdrawal</p>
+
+            <hr class="calc-divider">
+
+            <div class="calc-row">
+              <span class="calc-row-label">Years investing</span>
+              <span class="calc-row-val" id="r-out-yrs">49</span>
+            </div>
+            <div class="calc-row">
+              <span class="calc-row-label">Total you contribute</span>
+              <span class="calc-row-val" id="r-out-contrib">$0</span>
+            </div>
+            <div class="calc-row">
+              <span class="calc-row-label">Tax-free growth</span>
+              <span class="calc-row-val hi" id="r-out-growth">$0</span>
+            </div>
+            <div class="calc-row" id="r-adv-row" style="display:none">
+              <span class="calc-row-label">Head start vs. starting at 25</span>
+              <span class="calc-row-val hi" id="r-out-adv">$0</span>
+            </div>
+
+            <p class="calc-note">This balance grows 100% tax-free. You won't owe a cent on it when you retire — unlike a traditional 401(k) or brokerage account.</p>
+          </div>
+
+        </div>
+      </div>
+
+      <!-- ═══════════════════════════════════════
+           PANEL 2 — BUDGET
+      ═══════════════════════════════════════ -->
+      <div id="calc-budget" class="calc-panel">
+        <div class="calc-layout">
+
+          <div class="calc-inputs">
+            <h3>50/30/20 Budget Calculator</h3>
+            <p>Enter your monthly take-home pay and see exactly how to split it into needs, wants, and savings — the framework from Karthik's first article.</p>
+
+            <div class="calc-group">
+              <div class="calc-group-header">
+                <label for="b-income">Monthly Take-Home Pay</label>
+              </div>
+              <div class="calc-input-wrap">
+                <span class="pfx">$</span>
+                <input type="number" id="b-income" value="1500" min="0" step="50"
+                       oninput="calcBudget()">
+              </div>
+              <p class="calc-hint">Use your net pay — the amount deposited after taxes.</p>
+            </div>
+
+            <div style="background: var(--mint-pale); border-radius: var(--r); padding: 20px; margin-top: 28px;">
+              <h4 style="font-size:.9rem; margin-bottom:12px; color: var(--navy);">How the 50/30/20 rule works</h4>
+              <div style="display:flex; flex-direction:column; gap:8px;">
+                <div style="display:flex; align-items:center; gap:10px;">
+                  <div style="width:10px;height:10px;border-radius:50%;background:var(--mint-mid);flex-shrink:0"></div>
+                  <span style="font-size:.875rem; color:var(--text-mid)"><strong style="color:var(--navy)">50% — Needs:</strong> rent, food, transport, utilities</span>
+                </div>
+                <div style="display:flex; align-items:center; gap:10px;">
+                  <div style="width:10px;height:10px;border-radius:50%;background:#8B7FE8;flex-shrink:0"></div>
+                  <span style="font-size:.875rem; color:var(--text-mid)"><strong style="color:var(--navy)">30% — Wants:</strong> dining out, clothes, subscriptions</span>
+                </div>
+                <div style="display:flex; align-items:center; gap:10px;">
+                  <div style="width:10px;height:10px;border-radius:50%;background:#F59E0B;flex-shrink:0"></div>
+                  <span style="font-size:.875rem; color:var(--text-mid)"><strong style="color:var(--navy)">20% — Savings:</strong> emergency fund, Roth IRA, goals</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="calc-results">
+            <p class="calc-result-eyebrow">Your Monthly Split</p>
+            <div class="budget-bar">
+              <div class="budget-bar__needs"></div>
+              <div class="budget-bar__wants"></div>
+              <div class="budget-bar__savings"></div>
+            </div>
+            <div class="budget-legend">
+              <div class="budget-legend-item">
+                <div class="budget-legend-left">
+                  <div class="budget-dot budget-dot--needs"></div>
+                  <span class="budget-legend-label">Needs <span class="budget-legend-pct">(50%)</span></span>
+                </div>
+                <span class="budget-legend-val" id="b-out-needs">$750</span>
+              </div>
+              <div class="budget-legend-item">
+                <div class="budget-legend-left">
+                  <div class="budget-dot budget-dot--wants"></div>
+                  <span class="budget-legend-label">Wants <span class="budget-legend-pct">(30%)</span></span>
+                </div>
+                <span class="budget-legend-val" id="b-out-wants">$450</span>
+              </div>
+              <div class="budget-legend-item">
+                <div class="budget-legend-left">
+                  <div class="budget-dot budget-dot--savings"></div>
+                  <span class="budget-legend-label">Savings <span class="budget-legend-pct">(20%)</span></span>
+                </div>
+                <span class="budget-legend-val" id="b-out-savings">$300</span>
+              </div>
+            </div>
+
+            <hr class="calc-divider">
+
+            <p class="calc-note">Put your <strong style="color:var(--mint)"><span id="b-note-savings">$300</span></strong> savings toward an emergency fund first (3 months of expenses), then start contributing to a Roth IRA.</p>
+          </div>
+
+        </div>
+      </div>
+
+      <!-- ═══════════════════════════════════════
+           PANEL 3 — COMPOUND INTEREST
+      ═══════════════════════════════════════ -->
+      <div id="calc-compound" class="calc-panel">
+        <div class="calc-layout">
+
+          <div class="calc-inputs">
+            <h3>Compound Interest Calculator</h3>
+            <p>Watch your money grow over time. The secret is that your earnings generate their own earnings — and it accelerates dramatically with time.</p>
+
+            <div class="calc-group">
+              <div class="calc-group-header">
+                <label for="ci-principal">Starting Amount</label>
+              </div>
+              <div class="calc-input-wrap">
+                <span class="pfx">$</span>
+                <input type="number" id="ci-principal" value="0" min="0" step="100"
+                       oninput="calcCompound()">
+              </div>
+              <p class="calc-hint">Even starting at $0 works — just keep contributing monthly.</p>
+            </div>
+
+            <div class="calc-group">
+              <div class="calc-group-header">
+                <label for="ci-monthly">Monthly Contribution</label>
+              </div>
+              <div class="calc-input-wrap">
+                <span class="pfx">$</span>
+                <input type="number" id="ci-monthly" value="100" min="0" step="25"
+                       oninput="calcCompound()">
+              </div>
+            </div>
+
+            <div class="calc-group">
+              <div class="calc-group-header">
+                <label for="ci-rate">Annual Return Rate</label>
+                <span class="calc-val" id="ci-rate-v">7.0%</span>
+              </div>
+              <input type="range" class="calc-slider" id="ci-rate"
+                     min="1" max="15" step="0.5" value="7"
+                     oninput="calcCompound()">
+            </div>
+
+            <div class="calc-group">
+              <div class="calc-group-header">
+                <label for="ci-years">Time Horizon</label>
+                <span class="calc-val" id="ci-years-v">20 yrs</span>
+              </div>
+              <input type="range" class="calc-slider" id="ci-years"
+                     min="1" max="50" step="1" value="20"
+                     oninput="calcCompound()">
+            </div>
+          </div>
+
+          <div class="calc-results">
+            <p class="calc-result-eyebrow">Final Balance</p>
+            <p class="calc-result-hero" id="ci-out-balance">$0</p>
+            <p class="calc-result-hero-sub">after <span id="ci-years-display">20</span> years at <span id="ci-rate-display">7%</span></p>
+
+            <hr class="calc-divider">
+
+            <div class="calc-row">
+              <span class="calc-row-label">Total you invested</span>
+              <span class="calc-row-val" id="ci-out-invested">$0</span>
+            </div>
+            <div class="calc-row">
+              <span class="calc-row-label">Interest earned</span>
+              <span class="calc-row-val hi" id="ci-out-interest">$0</span>
+            </div>
+            <div class="calc-row">
+              <span class="calc-row-label">% of balance from growth</span>
+              <span class="calc-row-val hi" id="ci-out-pct">0%</span>
+            </div>
+
+            <p class="calc-note">The longer you wait, the more of your balance is "free" money your money earned for you. That's compound interest — and time is the only thing you can't buy more of.</p>
+          </div>
+
+        </div>
+      </div>
+
+      <!-- ═══════════════════════════════════════
+           PANEL 4 — LOAN
+      ═══════════════════════════════════════ -->
+      <div id="calc-loan" class="calc-panel">
+        <div class="calc-layout">
+
+          <div class="calc-inputs">
+            <h3>Loan Payment Calculator</h3>
+            <p>Whether it's a car loan or a student loan — see your monthly payment, total cost, and how much interest you're really paying on top of the sticker price.</p>
+
+            <div class="calc-group">
+              <div class="calc-group-header">
+                <label for="l-amount">Loan Amount</label>
+              </div>
+              <div class="calc-input-wrap">
+                <span class="pfx">$</span>
+                <input type="number" id="l-amount" value="15000" min="0" step="500"
+                       oninput="calcLoan()">
+              </div>
+            </div>
+
+            <div class="calc-group">
+              <div class="calc-group-header">
+                <label for="l-rate">Annual Interest Rate (APR)</label>
+                <span class="calc-val" id="l-rate-v">6.0%</span>
+              </div>
+              <input type="range" class="calc-slider" id="l-rate"
+                     min="1" max="25" step="0.25" value="6"
+                     oninput="calcLoan()">
+              <p class="calc-hint">Average new car loan rate (2025): ~7–9%. Student loans vary by type.</p>
+            </div>
+
+            <div class="calc-group">
+              <div class="calc-group-header">
+                <label for="l-term">Loan Term</label>
+              </div>
+              <select class="calc-select" id="l-term" onchange="calcLoan()">
+                <option value="12">12 months (1 year)</option>
+                <option value="24">24 months (2 years)</option>
+                <option value="36">36 months (3 years)</option>
+                <option value="48">48 months (4 years)</option>
+                <option value="60" selected>60 months (5 years)</option>
+                <option value="72">72 months (6 years)</option>
+                <option value="84">84 months (7 years)</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="calc-results">
+            <p class="calc-result-eyebrow">Monthly Payment</p>
+            <p class="calc-result-hero" id="l-out-pmt">$0</p>
+            <p class="calc-result-hero-sub">per month for <span id="l-term-display">60</span> months</p>
+
+            <hr class="calc-divider">
+
+            <div class="calc-row">
+              <span class="calc-row-label">Total paid back</span>
+              <span class="calc-row-val" id="l-out-total">$0</span>
+            </div>
+            <div class="calc-row">
+              <span class="calc-row-label">Total interest charged</span>
+              <span class="calc-row-val hi" id="l-out-interest">$0</span>
+            </div>
+            <div class="calc-row">
+              <span class="calc-row-label">Interest as % of loan</span>
+              <span class="calc-row-val" id="l-out-pct">0%</span>
+            </div>
+
+            <p class="calc-note">Even one extra payment per year can meaningfully reduce total interest and shorten the loan term. Try adjusting the term length above to see the trade-off.</p>
+          </div>
+
+        </div>
+      </div>
+
+      <!-- ═══════════════════════════════════════
+           PANEL 5 — CREDIT CARD
+      ═══════════════════════════════════════ -->
+      <div id="calc-credit" class="calc-panel">
+        <div class="calc-layout">
+
+          <div class="calc-inputs">
+            <h3>Credit Card Payoff Calculator</h3>
+            <p>See exactly how long it takes to pay off a balance — and what it actually costs you. This is why minimum payments are a trap.</p>
+
+            <div class="calc-group">
+              <div class="calc-group-header">
+                <label for="cc-balance">Current Balance</label>
+              </div>
+              <div class="calc-input-wrap">
+                <span class="pfx">$</span>
+                <input type="number" id="cc-balance" value="1000" min="0" step="50"
+                       oninput="calcCredit()">
+              </div>
+            </div>
+
+            <div class="calc-group">
+              <div class="calc-group-header">
+                <label for="cc-apr">Card APR</label>
+                <span class="calc-val" id="cc-apr-v">22.0%</span>
+              </div>
+              <input type="range" class="calc-slider" id="cc-apr"
+                     min="12" max="36" step="0.5" value="22"
+                     oninput="calcCredit()">
+              <p class="calc-hint">Average US credit card APR (2025): ~22%. Check your card's terms.</p>
+            </div>
+
+            <div class="calc-group">
+              <div class="calc-group-header">
+                <label for="cc-payment">Monthly Payment</label>
+              </div>
+              <div class="calc-input-wrap">
+                <span class="pfx">$</span>
+                <input type="number" id="cc-payment" value="50" min="0" step="10"
+                       oninput="calcCredit()">
+              </div>
+              <p class="calc-hint">Try your card's minimum payment — then see what happens when you pay more.</p>
+            </div>
+          </div>
+
+          <div class="calc-results">
+            <p class="calc-result-eyebrow">Months to Pay Off</p>
+            <p class="calc-result-hero" id="cc-out-months">—</p>
+            <p class="calc-result-hero-sub">at <span id="cc-apr-display">22%</span> APR</p>
+
+            <hr class="calc-divider">
+
+            <div class="calc-row">
+              <span class="calc-row-label">Total interest paid</span>
+              <span class="calc-row-val hi" id="cc-out-interest">—</span>
+            </div>
+            <div class="calc-row">
+              <span class="calc-row-label">Total paid (balance + interest)</span>
+              <span class="calc-row-val" id="cc-out-total">—</span>
+            </div>
+
+            <div class="calc-warning" id="cc-warn"></div>
+            <p class="calc-note" id="cc-note" style="display:none"></p>
+
+            <p class="calc-note" style="margin-top:12px">Credit cards are a useful tool when paid in full each month. Carrying a balance is expensive — the interest compounds daily on most cards.</p>
+          </div>
+
+        </div>
+      </div>
+
+      <!-- Disclaimer -->
+      <p style="margin-top:40px; font-size:.8125rem; color:var(--text-light); text-align:center; max-width:680px; margin-left:auto; margin-right:auto; line-height:1.7;">
+        These calculators are for educational purposes only and use simplified models. Results are estimates and should not be taken as financial advice. Actual returns, rates, and tax treatment will vary.
+      </p>
+
+    </div>
+  </section>
+
+  <!-- ARTICLE TIE-IN -->
+  <section style="background: var(--off-white); padding: 72px 0;">
+    <div class="container">
+      <div class="section-header section-header--center">
+        <span class="section-label">Go Deeper</span>
+        <h2>Read the articles behind the calculators.</h2>
+        <p>Each calculator connects to a real concept covered in Centsible's articles.</p>
+      </div>
+      <div class="cards-grid">
+        <a href="https://open.substack.com/pub/centsiblenews/p/how-i-blew-my-first-paycheck-and" class="card" target="_blank" rel="noopener noreferrer">
+          <div class="card__thumb card__thumb--saving">
+            <svg class="card__thumb-icon" viewBox="0 0 24 24" fill="none" stroke="#3D8B6E" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+              <ellipse cx="12" cy="8" rx="8" ry="4"/>
+              <path d="M4 8v4c0 2.21 3.58 4 8 4s8-1.79 8-4V8"/>
+              <path d="M4 12v4c0 2.21 3.58 4 8 4s8-1.79 8-4v-4"/>
+            </svg>
+          </div>
+          <div class="card__body">
+            <div class="card__meta"><span class="badge badge--saving">Saving</span><span class="card__read-time">5 min read</span></div>
+            <h3>How I Blew My First Paycheck — and What I Wish I Knew</h3>
+            <p>The story behind the 50/30/20 rule and why intentional spending is more freeing than restrictive.</p>
+            <div class="card__footer">
+              <span class="card__link">Read on Substack <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M12 5l7 7-7 7"/></svg></span>
+            </div>
+          </div>
+        </a>
+        <a href="https://open.substack.com/pub/centsiblenews/p/why-you-should-open-a-roth-ira-before" class="card" target="_blank" rel="noopener noreferrer">
+          <div class="card__thumb card__thumb--investing">
+            <svg class="card__thumb-icon" viewBox="0 0 24 24" fill="none" stroke="#1E3557" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+              <polyline points="23 6 13.5 15.5 8.5 10.5 1 18"/>
+              <polyline points="17 6 23 6 23 12"/>
+            </svg>
+          </div>
+          <div class="card__body">
+            <div class="card__meta"><span class="badge badge--investing">Investing</span><span class="card__read-time">6 min read</span></div>
+            <h3>Why You Should Open a Roth IRA Before You Graduate</h3>
+            <p>The math behind the Roth IRA calculator — and why your tax bracket right now is the lowest it may ever be.</p>
+            <div class="card__footer">
+              <span class="card__link">Read on Substack <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M12 5l7 7-7 7"/></svg></span>
+            </div>
+          </div>
+        </a>
+        <a href="https://centsiblenews.substack.com/" class="card" target="_blank" rel="noopener noreferrer">
+          <div class="card__thumb card__thumb--general">
+            <svg class="card__thumb-icon" viewBox="0 0 24 24" fill="none" stroke="#4A5A6B" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M22 4H2v4h20V4z"/><path d="M2 10v10l10-5 10 5V10H2z"/>
+            </svg>
+          </div>
+          <div class="card__body">
+            <div class="card__meta"><span class="badge badge--general">Newsletter</span></div>
+            <h3>More articles on Centsible's Substack</h3>
+            <p>Subscribe to get new guides on compound interest, loans, taxes, and credit cards as they publish.</p>
+            <div class="card__footer">
+              <span class="card__link">Visit Substack <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M12 5l7 7-7 7"/></svg></span>
+            </div>
+          </div>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__grid">
+        <div class="footer__brand">
+          <div class="footer__brand-row">
+            <img src="assets/logo.png" alt="Centsible" class="footer__logo-img">
+            <span class="footer__brand-name">Centsible</span>
+          </div>
+          <p class="footer__tagline">Financial literacy for the next generation. Free articles, live workshops, real skills.</p>
+        </div>
+        <div class="footer__col">
+          <h4>Pages</h4>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="articles.html">Articles</a></li>
+            <li><a href="workshops.html">Workshops</a></li>
+            <li><a href="calculators.html">Calculators</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+        <div class="footer__col">
+          <h4>Topics</h4>
+          <ul>
+            <li><a href="articles.html?topic=saving">Saving</a></li>
+            <li><a href="articles.html?topic=investing">Investing</a></li>
+            <li><a href="articles.html?topic=taxes">Taxes</a></li>
+            <li><a href="articles.html?topic=general">General</a></li>
+          </ul>
+        </div>
+        <div class="footer__col">
+          <h4>Connect</h4>
+          <ul>
+            <li><a href="https://centsiblenews.substack.com/" target="_blank" rel="noopener">Substack</a></li>
+            <li><a href="#" target="_blank" rel="noopener">Instagram</a></li>
+            <li><a href="#" target="_blank" rel="noopener">LinkedIn</a></li>
+            <li><a href="contact.html">Email Us</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer__bottom">
+        <p>&copy; 2025 Centsible. All rights reserved.</p>
+        <a href="#">Privacy Policy</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="assets/script.js"></script>
+</body>
+</html>
